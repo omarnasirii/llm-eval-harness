@@ -1,0 +1,44 @@
+# Environment
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Modal
+.modal/
+
+# Langfuse
+.langfuse/
+
+# Evaluation results
+evals/results/
+*.jsonl.eval
+
+# Calibration
+harness/calibration/human_annotations.jsonl
+
+# Docker
+.docker/
